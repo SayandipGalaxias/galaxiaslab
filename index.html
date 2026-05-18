@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galaxias Lab</title>
+    <link href="./input.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./index.js"></script>
+</head>
+
+<body class="p-0 m-0 box-border bg-white relative gl-wrap">
+    <nav
+        class="h-16 w-full flex items-center justify-between px-5 lg:px-20 backdrop-blur-lg fixed top-0 left-0 z-50 bg-[#000000]/50">
+        <a href="/"><img src="./assets/logo.png" class="h-10 md:h-12 bg-[#ffffff] p-1 rounded-md" /></a>
+        <span class="hidden lg:flex items-center justify-center gap-8">
+            <ul class="w-fit h-full flex items-center gap-8 text-sm uppercase">
+                <li>
+                    <a class="text-[#ffc400] border-b-2 border-b-transparent hover:border-b-[#020d14eb]"
+                        href="#home">Home</a>
+                </li>
+                <li>
+                    <a class="text-[#ffc400] border-b-2 border-b-transparent hover:border-b-[#020d14eb]"
+                        href="#services">Services</a>
+                </li>
+                <li>
+                    <a class="text-[#ffc400] border-b-2 border-b-transparent hover:border-b-[#020d14eb]"
+                        href="#products">Products</a>
+                </li>
+                <li>
+                    <a class="text-[#ffc400] border-b-2 border-b-transparent hover:border-b-[#020d14eb]"
+                        href="#contact">Contact</a>
+                </li>
+                <li>
+                    <a class="text-[#ffc400] border-b-2 border-b-transparent hover:border-b-[#020d14eb]"
+                        href="./careers.html" target="_blank">Careers</a>
+                </li>
+            </ul>
+            <a href="#contact"
+                class="h-10 w-fit px-4 bg-[#ffc400] flex items-center justify-center rounded text-sm text-[#020d14eb] font-medium">
+                Get Started
+            </a>
+        </span>
+        <button class="block lg:hidden h-8 w-8 bg-[#ffc400] rounded p-1">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                <g id="SVGRepo_iconCarrier">
+                    <path d="M4 6H20M4 12H20M4 18H20" stroke="#020d14" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                </g>
+            </svg>
+        </button>
+    </nav>
+
+    <section id="home"
+        class="relative bg-[#020d14] px-5 lg:px-20 text-white h-[564px] md:h-[514px] z-0 flex items-center pt-16">
+        <canvas id="hero-canvas" class=""></canvas>
+        <div class="max-w-[800px] relative z-[3]">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 mb-5">
+                <div class="w-10 h-[1px] bg-[#ffc400] opacity-50 hidden lg:block"></div>
+                <span class="text-xs uppercase text-[#ffc400] tracking-widest">Software &amp; Technology
+                    Solutions</span>
+                <div class="w-56 h-[1px] bg-[#ffc400] opacity-50 lg:hidden"></div>
+            </div>
+            <h1 class="gl-hero-h1 text-4xl md:text-[54px] leading-tight">
+                Where <em class="gl-hero-h1-em">Vision</em> Meets<br />Digital
+                Excellence
+            </h1>
+            <div class="gl-tagline text-base">
+                ✦ Ease the planet with innovation ✦
+            </div>
+            <p class="text-sm md:text-base text-[#ffffff99] font-light mb-10">
+                We craft bespoke software solutions, scalable digital platforms, and
+                intelligent systems that transform how businesses operate and shape a
+                better world.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 items-center">
+                <a href="#services"
+                    class="bg-[#ffc400] text-[#02445e] w-full md:w-80 border-none py-3 text-xs md:text-sm font-medium -tracking-tighter uppercase cursor-pointer rounded-sm btn-primary hover:bg-[#d5a400] flex items-center justify-center">
+                    Explore Our Services
+                </a>
+                <button
+                    class="btn-ghost bg-transparent w-full md:w-80 text-[#ffffffcc] border border-[#ffffff33] py-3 text-xs md:text-sm font-medium -tracking-tighter uppercase cursor-pointer rounded-sm hover:border-[#ffc400] hover:text-[#ffc400]">
+                    View Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="bg-[#ffc400] w-full h-fit grid grid-cols-2 md:grid-cols-4 gap-3 py-5 px-5 lg:px-20">
+        <div class="flex items-start md:items-center justify-center flex-col gap-1">
+            <h3 class="text-lg font-bold text-[#02445e]">150+</h3>
+            <p class="text-xs text-center uppercase text-[#02445e]">
+                Projects Delivered
+            </p>
+        </div>
+
+        <div class="flex items-start md:items-center justify-center flex-col gap-1">
+            <h3 class="text-lg font-bold text-[#02445e]">32+</h3>
+            <p class="text-xs text-center uppercase text-[#02445e]">
+                Years of Experience
+            </p>
+        </div>
+
+        <div class="flex items-start md:items-center justify-center flex-col gap-1">
+            <h3 class="text-lg font-bold text-[#02445e]">50+</h3>
+            <p class="text-xs text-center uppercase text-[#02445e]">
+                Global Clients
+            </p>
+        </div>
+
+        <div class="flex items-start md:items-center justify-center flex-col gap-1">
+            <h3 class="text-lg font-bold text-[#02445e]">100+</h3>
+            <p class="text-xs text-center uppercase text-[#02445e]">
+                Client Satisfaction
+            </p>
+        </div>
+    </section>
+
+    <section class="px-5 py-5 lg:py-16 lg:px-20 bg-white">
+
+        <div class="mb-12">
+            <div class="text-xs uppercase text-yellow-600 font-normal mb-2 tracking-widest" style="color:#ffc400;">
+                What we do
+            </div>
+            <div class="text-4xl font-semibold font-cormorant" style="color:#02445e;">
+                Our Core Services
+            </div>
+            <div class="text-sm font-light mt-2" style="color:#3a5666;">
+                End-to-end technology services designed to build, scale, and future-proof your business — and the
+                planet.
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-stretch border-b transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group"
+            style="border-color:#02445e1f;">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="0"></canvas>
+                <div class="absolute top-0 right-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M3.46447 3.46447C2 4.92893 2 7.28595 2 12C2 16.714 2 19.0711 3.46447 20.5355C4.92893 22 7.28595 22 12 22C16.714 22 19.0711 22 20.5355 20.5355C22 19.0711 22 16.714 22 12C22 7.28595 22 4.92893 20.5355 3.46447C19.0711 2 16.714 2 12 2C7.28595 2 4.92893 2 3.46447 3.46447ZM6.42385 9.51988C6.68903 9.20167 7.16195 9.15868 7.48016 9.42385L7.75658 9.6542C8.36153 10.1583 8.87653 10.5874 9.23295 10.9821C9.61151 11.4013 9.90694 11.8834 9.90694 12.5C9.90694 13.1166 9.61151 13.5987 9.23295 14.0179C8.87653 14.4126 8.36153 14.8418 7.75658 15.3458L7.48016 15.5762C7.16195 15.8414 6.68903 15.7984 6.42385 15.4802C6.15868 15.1619 6.20167 14.689 6.51988 14.4239L6.75428 14.2285C7.41285 13.6797 7.84348 13.3185 8.11968 13.0126C8.38196 12.7222 8.40694 12.586 8.40694 12.5C8.40694 12.414 8.38196 12.2779 8.11968 11.9874C7.84348 11.6815 7.41285 11.3203 6.75429 10.7715L6.51988 10.5762C6.20167 10.311 6.15868 9.83809 6.42385 9.51988ZM17.75 15C17.75 15.4142 17.4142 15.75 17 15.75H12C11.5858 15.75 11.25 15.4142 11.25 15C11.25 14.5858 11.5858 14.25 12 14.25H17C17.4142 14.25 17.75 14.5858 17.75 15Z"
+                                fill="#ffc400" />
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest"
+                        style="color:rgba(212,175,55,.65);">Custom Software</span>
+                </div>
+            </div>
+
+            <div class="flex-1 px-0 md:px-10 py-10 flex flex-col justify-center">
+                <span
+                    class="self-start inline-block text-xs tracking-widest uppercase font-medium px-3 py-1 rounded-sm mb-4"
+                    style="background:rgba(212,175,55,.1);color:#a07c10;">Most Popular</span>
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 01</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">Custom
+                    Software Development</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Tailored applications built to your exact specifications — from MVPs to enterprise-grade platforms
+                    that scale with your growth and stand the test of time.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Web &amp; desktop application development</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>API design and third-party integrations</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Legacy system modernisation</li>
+                </ul>
+                <button
+                    class=" self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse items-stretch border-b transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group"
+            style="border-color:#02445e1f;">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="1"></canvas>
+                <!-- Gold left border line (reversed row) -->
+                <div class="absolute top-0 left-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.2857 20C19.4416 20 22 17.4717 22 14.3529C22 11.8811 20.393 9.78024 18.1551 9.01498C17.8371 6.19371 15.4159 4 12.4762 4C9.32028 4 6.7619 6.52827 6.7619 9.64706C6.7619 10.3369 6.88706 10.9978 7.11616 11.6089C6.8475 11.5567 6.56983 11.5294 6.28571 11.5294C3.91878 11.5294 2 13.4256 2 15.7647C2 18.1038 3.91878 20 6.28571 20H16.2857Z"
+                                fill="#ffc400" />
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest"
+                        style="color:rgba(212,175,55,.65);">Cloud &amp; DevOps</span>
+                </div>
+            </div>
+            <div class="flex-1  px-0 md:px-10 py-10 flex flex-col justify-center">
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 02</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">Cloud &amp;
+                    DevOps Engineering</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Migrate, architect, and optimize cloud infrastructure with CI/CD pipelines that accelerate delivery
+                    and reduce operational risk at every stage.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>AWS, Azure &amp; GCP architecture</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>CI/CD pipeline setup &amp; automation</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Infrastructure as code (Terraform, Helm)</li>
+                </ul>
+                <button
+                    class=" self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-stretch border-b transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group"
+            style="border-color:#02445e1f;">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="2"></canvas>
+                <div class="absolute top-0 right-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg width="25" height="25" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"
+                            fill="none">
+                            <g fill="#ffc400" transform="translate(64,64)">
+                                <path
+                                    d="M320,64 L320,320 L64,320 L64,64 L320,64 Z M171.749388,128 L146.817842,128 L99.4840387,256 L121.976629,256 L130.913039,230.977 L187.575039,230.977 L196.319607,256 L220.167172,256 L171.749388,128 Z M260.093778,128 L237.691519,128 L237.691519,256 L260.093778,256 L260.093778,128 Z M159.094727,149.47526 L181.409039,213.333 L137.135039,213.333 L159.094727,149.47526 Z M341.333333,256 L384,256 L384,298.666667 L341.333333,298.666667 L341.333333,256 Z M85.3333333,341.333333 L128,341.333333 L128,384 L85.3333333,384 L85.3333333,341.333333 Z M170.666667,341.333333 L213.333333,341.333333 L213.333333,384 L170.666667,384 L170.666667,341.333333 Z M85.3333333,0 L128,0 L128,42.6666667 L85.3333333,42.6666667 L85.3333333,0 Z M256,341.333333 L298.666667,341.333333 L298.666667,384 L256,384 L256,341.333333 Z M170.666667,0 L213.333333,0 L213.333333,42.6666667 L170.666667,42.6666667 L170.666667,0 Z M256,0 L298.666667,0 L298.666667,42.6666667 L256,42.6666667 L256,0 Z M341.333333,170.666667 L384,170.666667 L384,213.333333 L341.333333,213.333333 L341.333333,170.666667 Z M0,256 L42.6666667,256 L42.6666667,298.666667 L0,298.666667 L0,256 Z M341.333333,85.3333333 L384,85.3333333 L384,128 L341.333333,128 L341.333333,85.3333333 Z M0,170.666667 L42.6666667,170.666667 L42.6666667,213.333333 L0,213.333333 L0,170.666667 Z M0,85.3333333 L42.6666667,85.3333333 L42.6666667,128 L0,128 L0,85.3333333 Z" />
+                            </g>
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest" style="color:rgba(212,175,55,.65);">AI
+                        &amp; Data</span>
+                </div>
+            </div>
+            <div class="flex-1 px-0 md:px-10 py-10 flex flex-col justify-center">
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 03</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">AI &amp;
+                    Data Intelligence</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Leverage machine learning, predictive analytics, and AI integrations to unlock insights and automate
+                    complex business decisions with precision.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Machine learning model development</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Real-time analytics dashboards</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>LLM integration &amp; fine-tuning</li>
+                </ul>
+                <button
+                    class=" self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row-reverse items-stretch border-b transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group"
+            style="border-color:#02445e1f;">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="3"></canvas>
+                <div class="absolute top-0 left-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg fill="#ffc400" width="30" height="30" viewBox="-8.5 0 32 32"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M11.84 27.84h-8.32c-1.96 0-3.52-1.6-3.52-3.52v-16.64c0-1.96 1.6-3.52 3.52-3.52h8.32c1.96 0 3.52 1.6 3.52 3.52v16.64c0 1.92-1.56 3.52-3.52 3.52zM3.52 5.84c-1 0-1.84 0.84-1.84 1.84v16.64c0 1 0.84 1.84 1.84 1.84h8.32c1 0 1.84-0.84 1.84-1.84v-16.64c0-1-0.84-1.84-1.84-1.84h-8.32zM7.68 25.12c-1.52 0-2.76-1.24-2.76-2.76s1.24-2.76 2.76-2.76 2.76 1.24 2.76 2.76c0 1.52-1.24 2.76-2.76 2.76zM7.68 21.24c-0.6 0-1.080 0.48-1.080 1.080s0.48 1.080 1.080 1.080 1.080-0.48 1.080-1.080c0.040-0.56-0.48-1.080-1.080-1.080z" />
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest"
+                        style="color:rgba(212,175,55,.65);">Mobile Apps</span>
+                </div>
+            </div>
+            <div class="flex-1 px-0 md:px-10 py-10 flex flex-col justify-center">
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 04</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">Mobile App
+                    Development</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Native and cross-platform mobile experiences with polished UX, seamless performance, and deep
+                    backend integrations that delight users.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>iOS &amp; Android native development</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>React Native &amp; Flutter cross-platform</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>App Store optimisation &amp; deployment</li>
+                </ul>
+                <button
+                    class=" self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-stretch border-b transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group"
+            style="border-color:#02445e1f;">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="4"></canvas>
+                <div class="absolute top-0 right-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg fill="#ffc400" width="20" height="20" viewBox="0 0 32 32"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M31,31.36H1v-0.72h30V31.36z M31,28.36H1v-0.72h30V28.36z M31,25.36H1v-0.72h30V25.36z M31,22.36H1c-0.199,0-0.36-0.161-0.36-0.36V1c0-0.199,0.161-0.36,0.36-0.36h30c0.199,0,0.36,0.161,0.36,0.36v21C31.36,22.199,31.199,22.36,31,22.36z M1.36,21.64h29.28V4.36H1.36V21.64z M1.36,3.64h29.28V1.36H1.36V3.64z M29,2.5C29,2.776,28.776,3,28.5,3S28,2.776,28,2.5S28.224,2,28.5,2S29,2.224,29,2.5z M26.5,2C26.224,2,26,2.224,26,2.5S26.224,3,26.5,3S27,2.776,27,2.5S26.776,2,26.5,2z M24.5,2C24.224,2,24,2.224,24,2.5S24.224,3,24.5,3S25,2.776,25,2.5S24.776,2,24.5,2z M10,14.36H4v-0.72h6V14.36z M10,11.36H4v-0.72h6V11.36z M10,8.36H4V7.64h6V8.36z" />
+                            <rect style="fill:none;" width="32" height="32" />
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest"
+                        style="color:rgba(212,175,55,.65);">UI/UX Design</span>
+                </div>
+            </div>
+            <div class="flex-1 px-0 md:px-10 py-10 flex flex-col justify-center">
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 05</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">UI/UX
+                    Design</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Human-centred design research, prototyping, and design systems that translate complexity into
+                    intuitive, beautiful digital experiences users love.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>User research &amp; journey mapping</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Interactive prototyping &amp; wireframing</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Design system creation</li>
+                </ul>
+                <button
+                    class=" self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <div
+            class="flex flex-col md:flex-row-reverse items-stretch transition-colors duration-300 min-h-[280px] hover:bg-blue-50 group">
+            <div class="flex-none w-full md:w-5/12 relative overflow-hidden" style="background:#020d14;">
+                <canvas class="svc-canvas" data-idx="5"></canvas>
+                <div class="absolute top-0 left-0 w-[3px] h-full z-10"
+                    style="background:linear-gradient(to bottom,transparent,#ffc400,transparent);opacity:0.4;"></div>
+                <div class="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center"
+                        style="background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.35);">
+                        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M18.5408 4.17063L13.0408 2.11062C12.4708 1.90063 11.5408 1.90063 10.9708 2.11062L5.47078 4.17063C4.41078 4.57063 3.55078 5.81063 3.55078 6.94063V15.0406C3.55078 15.8506 4.08078 16.9206 4.73078 17.4006L10.2308 21.5106C11.2008 22.2406 12.7908 22.2406 13.7608 21.5106L19.2608 17.4006C19.9108 16.9106 20.4408 15.8506 20.4408 15.0406V6.94063C20.4508 5.81063 19.5908 4.57063 18.5408 4.17063ZM12.7508 12.8706V15.5006C12.7508 15.9106 12.4108 16.2506 12.0008 16.2506C11.5908 16.2506 11.2508 15.9106 11.2508 15.5006V12.8706C10.2408 12.5506 9.50078 11.6106 9.50078 10.5006C9.50078 9.12062 10.6208 8.00063 12.0008 8.00063C13.3808 8.00063 14.5008 9.12062 14.5008 10.5006C14.5008 11.6206 13.7608 12.5506 12.7508 12.8706Z"
+                                fill="#ffc400" />
+                        </svg>
+                    </div>
+                    <span class="font-cormorant text-xs italic tracking-widest"
+                        style="color:rgba(212,175,55,.65);">Cybersecurity</span>
+                </div>
+            </div>
+            <div class="flex-1 px-0 md:px-10 py-10 flex flex-col justify-center">
+                <div class="font-cormorant text-xs tracking-widest uppercase opacity-70 mb-2" style="color:#a07c10;">
+                    Service 06</div>
+                <div class="font-cormorant text-2xl font-semibold leading-tight mb-4" style="color:#02445e;">
+                    Cybersecurity &amp; Compliance</div>
+                <p class="text-sm font-light leading-relaxed mb-6" style="color:#3a5666;">
+                    Security audits, penetration testing, and compliance frameworks to protect your assets and build
+                    trust with your customers and stakeholders.
+                </p>
+                <ul class="list-none mb-6 space-y-1">
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Penetration testing &amp; vulnerability
+                        assessment</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>ISO 27001 &amp; SOC 2 compliance</li>
+                    <li class="text-sm font-light flex items-center gap-2" style="color:#3a5666;"><span
+                            class="inline-block w-1.5 h-1.5 rounded-full flex-shrink-0"
+                            style="background:#ffc400;opacity:.8;"></span>Security monitoring &amp; incident response
+                    </li>
+                </ul>
+                <button
+                    class="self-start flex items-center gap-1.5 text-xs tracking-widest uppercase font-medium transition-colors duration-200 border-0 bg-transparent cursor-pointer p-0"
+                    style="color:#02445e;" onmouseover="this.style.color='#ffc400'"
+                    onmouseout="this.style.color='#02445e'">
+                    Learn more <i class="ti ti-arrow-right text-base"></i>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="relative overflow-hidden bg-[#020d14]" id="cta_section">
+        <canvas id="cta-canvas" class="absolute top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+
+        <div
+            class="absolute top-0 left-0 right-0 h-px z-10 bg-gradient-to-r from-transparent via-yellow-500 to-transparent opacity-50">
+        </div>
+
+        <div
+            class="relative z-10 w-full mx-auto px-5 py-10 sm:px-10 sm:py-14 lg:px-20 lg:py-16 flex flex-col items-center text-center gap-6 lg:flex-row lg:items-center lg:justify-between lg:text-left lg:gap-10">
+
+            <div class="flex-1 min-w-0">
+                <h2 class="font-cormorant font-semibold leading-tight text-white text-3xl sm:text-4xl lg:text-5xl">
+                    Ready to build something
+                    <em class="not-italic text-yellow-500">extraordinary</em><br class="hidden sm:block" />
+                    <span class="sm:hidden"> </span>for the planet?
+                </h2>
+                <p
+                    class="font-light mt-3 leading-relaxed text-white text-opacity-50 text-xs max-w-xs mx-auto sm:text-sm sm:max-w-sm lg:mx-0 lg:max-w-md">
+                    Let's discuss your project — no commitment, just a conversation about what's possible.
+                </p>
+            </div>
+
+            <div
+                class="shrink-0 w-full sm:w-auto flex flex-col sm:flex-row lg:flex-col gap-3 items-stretch sm:items-center lg:items-stretch">
+
+                <button
+                    class="font-medium uppercase tracking-widest cursor-pointer rounded-sm transition-colors duration-200 text-xs py-3.5 px-8 sm:text-sm sm:py-4 sm:px-10  bg-yellow-500 hover:bg-yellow-400 text-blue-900 border-0">
+                    Schedule a Free Consultation
+                </button>
+
+                <button
+                    class="font-light uppercase tracking-widest cursor-pointer rounded-sm transition-colors duration-200 text-xs py-3.5 px-8 sm:text-sm sm:py-4 sm:px-10 bg-transparent text-white text-opacity-60 hover:text-yellow-500 border border-white border-opacity-20 hover:border-yellow-500 hover:border-opacity-50">
+                    View Our Work
+                </button>
+
+            </div>
+        </div>
+
+        <div
+            class="absolute bottom-0 left-0 right-0 h-px z-10 bg-gradient-to-r from-transparent via-yellow-500 to-transparent opacity-30">
+        </div>
+
+    </div>
+
+    <section class="bg-[#f4f9fb] px-5 lg:px-20 py-14">
+        <div class="mb-10">
+            <div class="text-xs font-medium tracking-widest uppercase text-[#02445e99] mb-2">How we work</div>
+            <div class="font-['Cormorant_Garamond'] text-3xl font-semibold text-[#02445e]">Our Process</div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+            <div>
+                <div class="font-['Cormorant_Garamond'] text-[48px] font-semibold leading-none text-[#02445e99] mb-2">01
+                </div>
+                <div class="w-7 h-[2px] bg-[#c9a84c] mb-4"></div>
+                <div class="font-['Cormorant_Garamond'] text-[17px] font-semibold text-[#02445e] mb-2">Discovery &amp;
+                    Strategy</div>
+                <div class="text-[13px] text-[#5a7a88] leading-[1.65] font-light">Deep-dive workshops to understand your
+                    goals before a single line of code is written.</div>
+            </div>
+
+            <div>
+                <div class="font-['Cormorant_Garamond'] text-[48px] font-semibold leading-none text-[#02445e99] mb-2">02
+                </div>
+                <div class="w-7 h-[2px] bg-[#c9a84c] mb-4"></div>
+                <div class="font-['Cormorant_Garamond'] text-[17px] font-semibold text-[#02445e] mb-2">Design &amp;
+                    Architecture</div>
+                <div class="text-[13px] text-[#5a7a88] leading-[1.65] font-light">System architecture and UI prototypes
+                    reviewed and approved at every step.</div>
+            </div>
+
+            <div>
+                <div class="font-['Cormorant_Garamond'] text-[48px] font-semibold leading-none text-[#02445e99] mb-2">03
+                </div>
+                <div class="w-7 h-[2px] bg-[#c9a84c] mb-4"></div>
+                <div class="font-['Cormorant_Garamond'] text-[17px] font-semibold text-[#02445e] mb-2">Build &amp;
+                    Iterate</div>
+                <div class="text-[13px] text-[#5a7a88] leading-[1.65] font-light">Agile sprints with weekly demos —
+                    adjustments are welcome, not extra-cost.</div>
+            </div>
+
+            <div>
+                <div class="font-['Cormorant_Garamond'] text-[48px] font-semibold leading-none text-[#02445e99] mb-2">04
+                </div>
+                <div class="w-7 h-[2px] bg-[#c9a84c] mb-4"></div>
+                <div class="font-['Cormorant_Garamond'] text-[17px] font-semibold text-[#02445e] mb-2">Launch &amp;
+                    Scale</div>
+                <div class="text-[13px] text-[#5a7a88] leading-[1.65] font-light">Rigorous QA, seamless deployment, and
+                    ongoing support beyond launch day.</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-white px-5 lg:px-20 py-14">
+        <div class="mb-10">
+            <div class="text-xs font-medium tracking-widest uppercase text-[#02445e99] mb-2">Client voices</div>
+            <div class="font-['Cormorant_Garamond'] text-3xl font-semibold text-[#02445e]">What Our Clients Say</div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div class="border border-[#e0e8ec] rounded-sm p-7 relative">
+                <span
+                    class="font-['Cormorant_Garamond'] text-[56px] text-[#c9a84c] absolute top-2 left-6 leading-none opacity-35">"</span>
+                <p class="text-[14px] text-[#1a2e36] leading-[1.75] font-light italic mt-4 mb-5">Galaxias Lab
+                    transformed our legacy platform into a modern, high-performing system in under six months. The
+                    team's technical depth and communication were exceptional throughout.</p>
+                <div class="flex items-center gap-[10px]">
+                    <div
+                        class="w-9 h-9 rounded-full bg-[#02445e] flex items-center justify-center text-[12px] font-medium text-[#c9a84c] shrink-0">
+                        AK</div>
+                    <div>
+                        <div class="text-[13px] font-medium text-[#02445e]">Arjun Kapoor</div>
+                        <div class="text-[11px] text-[#5a7a88] font-light">CTO, FinVault Technologies</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border border-[#e0e8ec] rounded-sm p-7 relative">
+                <span
+                    class="font-['Cormorant_Garamond'] text-[56px] text-[#c9a84c] absolute top-2 left-6 leading-none opacity-35">"</span>
+                <p class="text-[14px] text-[#1a2e36] leading-[1.75] font-light italic mt-4 mb-5">The AI analytics
+                    dashboard they built gave us visibility we'd never had before. Real ROI within the first quarter —
+                    we've already commissioned phase two.</p>
+                <div class="flex items-center gap-[10px]">
+                    <div
+                        class="w-9 h-9 rounded-full bg-[#02445e] flex items-center justify-center text-[12px] font-medium text-[#c9a84c] shrink-0">
+                        SR</div>
+                    <div>
+                        <div class="text-[13px] font-medium text-[#02445e]">Sneha Rao</div>
+                        <div class="text-[11px] text-[#5a7a88] font-light">Head of Operations, LogiFlow</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="bg-[#02445e] py-5 lg:py-8 px-5 lg:px-20">
+        <div class="w-full mx-auto bg-[#f8f6f1]  px-5 sm:px-8 lg:px-16 py-8 sm:py-12 lg:py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+
+                <div class="flex flex-col h-full justify-between">
+
+                    <div>
+                        <span
+                            class="inline-flex items-center gap-2 text-xs sm:text-sm tracking-[0.2em] uppercase text-[#3a5666] mb-5 font-josh">
+                            <span class="w-8 h-[1px] bg-[#ffc400]"></span>
+                            Contact Us
+                        </span>
+
+                        <h2
+                            class="text-[#0c1f2a] text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight max-w-xl font-cormorant">
+                            Let's Build <br />
+                            Something Amazing
+                        </h2>
+
+                        <p class="mt-5 text-[#3a5666] text-base sm:text-lg leading-relaxed max-w-md font-josh">
+                            Ready to transform your ideas into reality? Get in touch
+                            with us today.
+                        </p>
+                    </div>
+
+                    <div class="hidden md:flex mt-10 lg:mt-16">
+                        <!-- <div
+                            class="w-40 h-40 lg:w-52 lg:h-52 border-[6px] border-[#02445e] rounded-[2rem] rotate-12 opacity-10">
+                        </div> -->
+                        <svg width="150px" height="150px" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" transform="rotate(-45)">
+                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                            <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                            <g id="SVGRepo_iconCarrier">
+                                <path d="M5.5 9H3.5" stroke="#ffc400" stroke-width="1.5" stroke-linecap="round"></path>
+                                <path d="M5 15L4 15" stroke="#ffc400" stroke-width="1.5" stroke-linecap="round"></path>
+                                <path d="M4 12H2" stroke="#ffc400" stroke-width="1.5" stroke-linecap="round"></path>
+                                <path
+                                    d="M12.0409 12.7649C12.4551 12.7649 12.7909 12.4291 12.7909 12.0149C12.7909 11.6007 12.4551 11.2649 12.0409 11.2649V12.7649ZM9.26797 12.7649H12.0409V11.2649H9.26797V12.7649Z"
+                                    fill="#ffc400"></path>
+                                <path
+                                    d="M11.8369 4.80857L12.1914 4.14766L11.8369 4.80857ZM20.5392 9.47684L20.1846 10.1377L20.5392 9.47684ZM20.5356 14.5453L20.8891 15.2068L20.5356 14.5453ZM11.8379 19.1934L11.4844 18.5319H11.4844L11.8379 19.1934ZM8.13677 15.7931L7.41828 15.578L8.13677 15.7931ZM8.13127 8.2039L7.41256 8.41827L8.13127 8.2039ZM9.18255 11.7286L8.46384 11.9429L9.18255 11.7286ZM11.4823 5.46948L20.1846 10.1377L20.8937 8.81593L12.1914 4.14766L11.4823 5.46948ZM20.1821 13.8839L11.4844 18.5319L12.1914 19.8548L20.8891 15.2068L20.1821 13.8839ZM8.85526 16.0082L9.90074 12.5163L8.46376 12.0861L7.41828 15.578L8.85526 16.0082ZM9.90126 11.5142L8.84998 7.98954L7.41256 8.41827L8.46384 11.9429L9.90126 11.5142ZM11.4844 18.5319C10.7513 18.9237 9.98824 18.7591 9.44091 18.2563C8.88829 17.7486 8.58451 16.9125 8.85526 16.0082L7.41828 15.578C6.97411 17.0615 7.47325 18.4855 8.4261 19.3609C9.38423 20.2411 10.8292 20.5828 12.1914 19.8548L11.4844 18.5319ZM20.1846 10.1377C21.6065 10.9005 21.6046 13.1236 20.1821 13.8839L20.8891 15.2068C23.3683 13.8819 23.3707 10.1447 20.8937 8.81593L20.1846 10.1377ZM12.1914 4.14766C10.8301 3.41739 9.38432 3.75692 8.42486 4.63604C7.47072 5.5103 6.96983 6.93392 7.41256 8.41827L8.84998 7.98954C8.5801 7.08467 8.88494 6.24894 9.43821 5.74199C9.98618 5.23991 10.7495 5.07638 11.4823 5.46948L12.1914 4.14766ZM9.90074 12.5163C9.9986 12.1895 9.99878 11.8412 9.90126 11.5142L8.46384 11.9429C8.47777 11.9896 8.47774 12.0394 8.46376 12.0861L9.90074 12.5163Z"
+                                    fill="#02445e"></path>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="bg-[#ffffff] border border-[rgba(2,68,94,0.12)] rounded p-5 sm:p-8 lg:p-10 shadow-sm">
+                    <form class="space-y-7 font-josh">
+
+                        <div>
+                            <input type="text" placeholder="Full name *"
+                                class="w-full bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition" />
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <input type="email" placeholder="Email *"
+                                class="w-full bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition" />
+
+                            <input type="text" placeholder="Phone number *"
+                                class="w-full bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition" />
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <input type="text" placeholder="Company name *"
+                                class="w-full bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition" />
+
+                            <input type="text" placeholder="Inquiry reason *"
+                                class="w-full bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition" />
+                        </div>
+
+                        <div>
+                            <textarea rows="4" placeholder="Message *"
+                                class="w-full resize-none bg-transparent border-b border-[rgba(2,68,94,0.25)] pb-3 outline-none text-[#0c1f2a] placeholder:text-[#3a5666] focus:border-[#ffc400] transition"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="bg-[#02445e] hover:bg-[#035a7c] font-cormorant text-[#f8f6f1] px-8 py-3.5 rounded font-medium transition-all duration-300 hover:scale-[1.02]">
+                            Let's Connect
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-14 lg:mt-20 pt-8 border-t border-[rgba(2,68,94,0.12)]">
+
+                <div class="text-center md:text-left">
+                    <p class="text-sm text-[#3a5666] mb-2 font-cormorant">Start a project</p>
+                    <a href="mailto:sales@galaxiaslab.com"
+                        class="text-[#0c1f2a] text-xl font-medium hover:text-[#02445e] transition font-josh">
+                        sales@galaxiaslab.com
+                    </a>
+                </div>
+
+                <div class="text-center">
+                    <p class="text-sm text-[#3a5666] mb-2 font-cormorant">Call us</p>
+                    <a href="tel:+919876543210"
+                        class="text-[#0c1f2a] text-xl font-medium hover:text-[#02445e] transition font-josh">
+                        +91 9876 543 210
+                    </a>
+                </div>
+
+                <div class="text-center md:text-right">
+                    <p class="text-sm text-[#3a5666] mb-2 font-cormorant">Our Office</p>
+                    <p class="text-[#0c1f2a] text-lg font-medium leading-relaxed font-josh">
+                        5th Floor, Queen's Mansion, <br />
+                        Park Street, Kolkata, 700071
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black p-5 lg:px-20 border-t-2 border-t-[#ffc400]">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-5">
+            <div class="flex flex-col gap-3 md:w-full md:col-span-2">
+                <div class="w-full flex gap-3 items-center md:justify-start justify-center lg:justify-normal">
+                    <img src="./assets/icon.png" class="h-10" />
+                    <div class="flex flex-col w-fit">
+                        <h2 class="text-[#ffc400] font-bold text-xl md:text-2xl">
+                            Galaxias Lab
+                        </h2>
+                        <p class="text-[#ffc40080] font-light text-xs">
+                            Ease the planet with innovation
+                        </p>
+                    </div>
+                </div>
+                <p class="text-[#ffffff59] text-xs md:text-sm text-center md:text-start lg:text-start">
+                    Crafting intelligent software solutions for ambitious businesses —
+                    and a better world.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:col-span-2 w-full justify-items-center">
+                <div class="h-full flex flex-col items-start justify-start gap-3 md:w-full">
+                    <h4 class="text-[#ffc400] md:text-lg uppercase">Services</h4>
+                    <ul class="text-xs md:text-sm flex flex-col gap-3">
+                        <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">Custom
+                            Software</a>
+                        <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">Cloud &
+                            DevOps</a>
+                        <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">AI &
+                            Data</a>
+                        <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">Mobile
+                            Development</a>
+                        <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">UI/UX
+                            Design</a>
+                    </ul>
+                </div>
+
+                <div class="h-full flex flex-col items-start justify-start gap-3 md:w-full">
+                    <h4 class="text-[#ffc400] uppercase">Company</h4>
+                    <ul class="text-xs md:text-sm flex flex-col gap-3">
+                        <a href="#home" class="text-[#ffffff59] hover:text-[#ffffff96]">About
+                            Us</a>
+                        <a href="#services" class="text-[#ffffff59] hover:text-[#ffffff96]">Services</a>
+                        <a href="#contact" class="text-[#ffffff59] hover:text-[#ffffff96]">Contact</a>
+                        <a href="./index.html" target="_blank"
+                            class="text-[#ffffff59] hover:text-[#ffffff96]">Careers</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-[#1a1a1a] my-5 md:border-2" />
+
+        <div class="w-full flex flex-col md:flex-row items-center gap-5 justify-between">
+            <ul class="flex text-xs md:text-sm justify-center md:justify-end gap-5 order-1 md:order-2">
+                <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">Privacy
+                    Policy</a>
+                <a href="./index.html" target="_blank" class="text-[#ffffff59] hover:text-[#ffffff96]">Terms of
+                    Services</a>
+            </ul>
+
+            <p id="copyright-text" class="text-sm md:text-base text-[#ffffff59] order-2 md:order-1"></p>
+        </div>
+    </footer>
+
+</body>
+
+<script>
+    document.getElementById("copyright-text").innerHTML =
+        `© ${new Date().getFullYear()} Galaxias Lab. All rights reserved.`;
+</script>
+
+</html>

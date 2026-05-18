@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.gl-wrap {
+  font-family: "Jost", sans-serif;
+  width: 100%;
+  background: #f8f6f1;
+}
+
+#hero-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.font-josh {
+  font-family: "Jost", sans-serif;
+}
+
+.gl-hero-h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.gl-hero-h1-em {
+  color: #ffc400;
+  font-style: italic;
+}
+
+.gl-tagline {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  color: rgba(212, 175, 55, 0.75);
+  letter-spacing: 0.1em;
+  margin-bottom: 1.25rem;
+}
+
+.gl-section-title {
+  font-family: "Cormorant Garamond", serif;
+  line-height: 1.15;
+}
+
+.gl-section-sub {
+  line-height: 1.7;
+  max-width: 540px;
+}
+
+.font-cormorant {
+  font-family: "Cormorant Garamond", serif;
+}
+
+#cta_section {
+  font-family: "Cormorant Garamond", serif;
+}
+
+#cta_section button {
+  font-family: "Jost", sans-serif;
+}
+.btn-primary {
+  transition:
+    background 0.2s,
+    transform 0.15s;
+  font-family: "Jost", sans-serif;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+  font-family: "Jost", sans-serif;
+}
+
+footer h2 {
+  font-family: "Cormorant Garamond";
+}
+
+footer p {
+  font-family: "Cormorant Garamond";
+}
+
+footer h4 {
+  font-family: "Cormorant Garamond";
+}
+
+footer ul {
+  font-family: "Cormorant Garamond";
+}
